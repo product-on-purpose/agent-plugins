@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Product on Purpose: thematic AI agent skill and tool collections for product work.",
-    "version": "1.133.0"
+    "version": "1.134.0"
   },
   "plugins": [
     {
@@ -15,10 +15,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/product-on-purpose/pm-skills.git",
-        "sha": "38511f618e3ad339b91dca0922927cde81f4cfde"
+        "sha": "b9005a5512c6c38cc441007e1fe80a6ca98de8fa"
       },
       "description": "Product management skills, sub-agents, and sprint tools across the full product lifecycle. Follows the agentskills.io specification.",
-      "version": "2.35.1",
+      "version": "2.36.0",
       "strict": true
     },
     {
