@@ -17,6 +17,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - `repin-watch` no longer mistakes any issue that mentions a member for that member's open re-pin issue. Its skip step searched open issues for the branch name without quotes. GitHub splits an unquoted `repin/<name>` into separate words and matches any issue body that contains all of them. The open bug report about the watch, #117, names every member, so from 2026-10-05 to 2026-10-13 the watch logged `agent-skills-toolkit` as behind on nine daily runs and skipped each time; #120 re-pinned it by hand. The search now quotes the branch. Measured on 2026-10-14: the quoted search matches no open issue for any of the six members, and against closed issues it still finds every real re-pin issue (#98, #92 and #90 for `agent-skills-toolkit`, #88 for `product-lifecycle-templates`). This is the third defect recorded on #117; the other two are not fixed here. Registry data unchanged.
 
+## [1.134.0] - 2026-12-10
+
+### Changed
+
+- Re-pinned `pm-skills` from **`v2.35.1`** (`38511f6`) to **`v2.36.0`** (`b9005a5`).
+
+  ```
+  sha              38511f6 -> b9005a5
+  entry version    2.35.1  -> 2.36.0
+  metadata.version 1.133.0 -> 1.134.0
+  ```
+
+  An additive minor on the member's side. It adds machine-readable output schemas for three
+  skills with an opt-in checker, an optional path in its competitive analysis skill for pricing
+  pages that render with JavaScript, and two community-contributed AI PRD samples. Links in its
+  release ZIP now resolve to the published docs site. The catalog stays 68 skills and 6
+  sub-agents, so the listing description and the README row do not move.
+
 ## [1.133.0] - 2026-12-06
 
 ### Changed
