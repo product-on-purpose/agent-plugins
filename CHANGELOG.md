@@ -17,6 +17,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - `repin-watch` no longer mistakes any issue that mentions a member for that member's open re-pin issue. Its skip step searched open issues for the branch name without quotes. GitHub splits an unquoted `repin/<name>` into separate words and matches any issue body that contains all of them. The open bug report about the watch, #117, names every member, so from 2026-10-05 to 2026-10-13 the watch logged `agent-skills-toolkit` as behind on nine daily runs and skipped each time; #120 re-pinned it by hand. The search now quotes the branch. Measured on 2026-10-14: the quoted search matches no open issue for any of the six members, and against closed issues it still finds every real re-pin issue (#98, #92 and #90 for `agent-skills-toolkit`, #88 for `product-lifecycle-templates`). This is the third defect recorded on #117; the other two are not fixed here. Registry data unchanged.
 
+## [1.137.0] - 2026-12-19
+
+### Changed
+
+- Re-pinned `critique-skills` from **`v0.3.1`** (`929cd95`) to **`v0.3.2`** (`c2eb6b5`).
+
+  ```
+  sha              929cd95 -> c2eb6b5
+  entry version    0.3.1   -> 0.3.2
+  metadata.version 1.136.0 -> 1.137.0
+  ```
+
+  A patch release on the member's side: three scripted checks stop reporting things the document does not hold.
+  `critique-accessibility` 0.2.1 no longer measures contrast against a CSS-variable or gradient background it cannot
+  see, `critique-clarity` and `critique-argument` 0.1.2 no longer grade tables and code as prose, and
+  `critique-microcopy` 0.1.2 reports input that is not in its format instead of grading it. No criterion is added,
+  and the listing description and the README row name no skill version, so neither moves. Applied with
+  `check-registry-pins.mjs --apply critique-skills`, then this entry was rewritten by hand on the maintainer's go.
+  `strict: true` preserved; no other member entry moves.
+
 ## [1.136.0] - 2026-12-13
 
 ### Changed
