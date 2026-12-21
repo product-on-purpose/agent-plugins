@@ -17,6 +17,25 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - `repin-watch` no longer mistakes any issue that mentions a member for that member's open re-pin issue. Its skip step searched open issues for the branch name without quotes. GitHub splits an unquoted `repin/<name>` into separate words and matches any issue body that contains all of them. The open bug report about the watch, #117, names every member, so from 2026-10-05 to 2026-10-13 the watch logged `agent-skills-toolkit` as behind on nine daily runs and skipped each time; #120 re-pinned it by hand. The search now quotes the branch. Measured on 2026-10-14: the quoted search matches no open issue for any of the six members, and against closed issues it still finds every real re-pin issue (#98, #92 and #90 for `agent-skills-toolkit`, #88 for `product-lifecycle-templates`). This is the third defect recorded on #117; the other two are not fixed here. Registry data unchanged.
 
+## [1.138.0] - 2026-12-21
+
+### Changed
+
+- Re-pinned `critique-skills` from **`v0.3.2`** (`c2eb6b5`) to **`v0.3.3`** (`660b231`).
+
+  ```
+  sha              c2eb6b5 -> 660b231
+  entry version    0.3.2   -> 0.3.3
+  metadata.version 1.137.0 -> 1.138.0
+  ```
+
+  A patch release on the member's side that ships its E80: below severity 3, scripted findings fill at most three
+  of the five places a critique keeps, and the model's findings fill the rest, so neither kind can crowd the other
+  out. Every skill's version moves, each re-measured at its own version on both pinned model tiers. No criterion is
+  added, and the listing description and the README row name no skill version, so neither moves. Applied with
+  `check-registry-pins.mjs --apply critique-skills`, then this entry was rewritten by hand on the maintainer's go.
+  `strict: true` preserved; no other member entry moves.
+
 ## [1.137.0] - 2026-12-19
 
 ### Changed
