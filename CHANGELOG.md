@@ -17,6 +17,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - `repin-watch` no longer mistakes any issue that mentions a member for that member's open re-pin issue. Its skip step searched open issues for the branch name without quotes. GitHub splits an unquoted `repin/<name>` into separate words and matches any issue body that contains all of them. The open bug report about the watch, #117, names every member, so from 2026-10-05 to 2026-10-13 the watch logged `agent-skills-toolkit` as behind on nine daily runs and skipped each time; #120 re-pinned it by hand. The search now quotes the branch. Measured on 2026-10-14: the quoted search matches no open issue for any of the six members, and against closed issues it still finds every real re-pin issue (#98, #92 and #90 for `agent-skills-toolkit`, #88 for `product-lifecycle-templates`). This is the third defect recorded on #117; the other two are not fixed here. Registry data unchanged.
 
+## [1.141.0] - 2026-12-24
+
+### Changed
+
+- Re-pinned `thinking-framework-skills` from **`v0.27.0`** (`192ff44`) to **`v0.27.1`** (`dd2a062`).
+
+  ```
+  sha              192ff44 -> dd2a062
+  entry version    0.27.0  -> 0.27.1
+  metadata.version 1.140.0 -> 1.141.0
+  ```
+
+  A patch release on the member's side: no skill, library page or worked example sends a user to another library
+  any more. No new skills, no governing tier changes, and the listing description and the README row do not move.
+  Applied on the maintainer's release approval for v0.27.1. `strict: true` preserved; no other member entry moves.
+
 ## [1.140.0] - 2026-12-23
 
 ### Changed
