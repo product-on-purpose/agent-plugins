@@ -17,6 +17,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - `repin-watch` no longer mistakes any issue that mentions a member for that member's open re-pin issue. Its skip step searched open issues for the branch name without quotes. GitHub splits an unquoted `repin/<name>` into separate words and matches any issue body that contains all of them. The open bug report about the watch, #117, names every member, so from 2026-10-05 to 2026-10-13 the watch logged `agent-skills-toolkit` as behind on nine daily runs and skipped each time; #120 re-pinned it by hand. The search now quotes the branch. Measured on 2026-10-14: the quoted search matches no open issue for any of the six members, and against closed issues it still finds every real re-pin issue (#98, #92 and #90 for `agent-skills-toolkit`, #88 for `product-lifecycle-templates`). This is the third defect recorded on #117; the other two are not fixed here. Registry data unchanged.
 
+## [1.142.0] - 2026-12-25
+
+### Changed
+
+- Re-pinned `agent-skills-toolkit` from **`v1.23.0`** (`eb6bfc3`) to **`v1.24.0`** (`b703d79`).
+
+  ```
+  sha              eb6bfc3 -> b703d79
+  entry version    1.23.0  -> 1.24.0
+  metadata.version 1.141.0 -> 1.142.0
+  ```
+
+  A minor release on the member's side: a plugin no longer needs a tier. The check runs 13 core rules for every
+  plugin that declares none, and a plugin switches on house rules by name. The Standard edition moves to 0.18.
+  The listing description and the README row change with it, because they named the Bronze, Silver and Gold
+  tiers. `strict: true` preserved; no other member entry moves.
+- **The listing contract asks for the core rules instead of a tier.** Clause L3 in `CONTRIBUTING.md` said that a
+  listed plugin declares a tier of at least universal (Bronze). It now says that the plugin passes the core rules of
+  `agent-skills-toolkit` with 0 errors, at the Standard version it pins. `standards/GOVERNANCE.md` quotes the new
+  wording. A member that still declares a tier meets the clause too.
+
 ## [1.141.0] - 2026-12-24
 
 ### Changed
