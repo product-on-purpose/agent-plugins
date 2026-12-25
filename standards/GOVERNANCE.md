@@ -32,7 +32,7 @@ The discipline that ties them together is **decouple-and-pin**, the same pattern
 
 - the marketplace pins each plugin by `sha`, not by vendoring its code;
 - each plugin pins the Standard by **version** (the `library.json` `standard` field), not by copying its text;
-- the listing contract pins the Standard by **reference** ("a listed plugin MUST conform at the version in its `library.json`, tier >= Bronze"), not by restating manifest, naming, or versioning rules.
+- the listing contract pins the Standard by **reference** ("a listed plugin MUST pass the toolkit's core rules at the version in its `library.json`"), not by restating manifest, naming, or versioning rules.
 
 There is exactly **one** normative copy of `STANDARD.md`. No other repo carries a divergent copy, only a pinned version reference. A plugin MUST NOT copy Standard text into itself.
 
