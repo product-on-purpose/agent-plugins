@@ -10,7 +10,7 @@
 |---|---|---|---|
 | L1 | A valid native plugin at the repo root | MUST | Install validation + registry review |
 | L2 | Independently valid; one-way pointing; no embedded self-listing marketplace | MUST | Review (two legacy violations tracked, Section 8) |
-| L3 | Binds the family Standard: root `library.json` pinning a Standard version and declaring a tier; conformant at that version, tier at least universal (Bronze) | MUST | Advisory; two legacy members converging (Section 8) |
+| L3 | Binds the family Standard: root `library.json` pinning a Standard version; passes the core rules of `agent-skills-toolkit` at that version | MUST | Advisory; two legacy members converging (Section 8) |
 | L4 | Release hygiene: the pinned `sha` sits on a release tag, versions agree everywhere, changelogs are written | MUST | Re-pin checklist (Section 7) + review |
 | L5 | The documentation site conforms to the family site standard | SHOULD (becomes MUST when STANDARD.md Section 14 lands) | Site CI guards in each member repo |
 | L6 | Repo scaffolding follows the intended family conventions | SHOULD (intended convention, pre-standard) | None; evidence gathering via the audit program |
@@ -33,9 +33,9 @@ New listings MUST meet L1-L4 from day one. Members listed before this contract c
 
 ## 4. L3 - the Standard, bound by version
 
-- The repo MUST carry a root `library.json` whose `standard` field pins the version of the Advanced Skill Library Standard it meets, and whose `tier` field declares its conformance target.
-- A listed plugin MUST conform to the Standard **at the version it pins**, at tier **universal (Bronze) or higher**. Conformance is demonstrated by the Standard's checks passing at the pinned commit: self-hosted in the plugin's own CI, or graded externally via the toolkit's outward-grading profile.
-- This contract deliberately restates none of the Standard's content. The manifest schema is STANDARD.md Section 5/5.1; the tiers are Section 2; the required checks are Section 4.2. When the Standard's version advances, members re-adopt on their own cadence by bumping their pin (GOVERNANCE.md Section 5); the pin, not this document, says which version of the family law a plugin meets.
+- The repo MUST carry a root `library.json` whose `standard` field pins the version of the Advanced Skill Library Standard it meets. The repo does not need a `tier` field. The toolkit is retiring its tiers, and Standard 0.18 makes the field optional.
+- A listed plugin MUST pass the **core rules** of `agent-skills-toolkit` with 0 errors, at the Standard version it pins. The check runs at the pinned commit, either in the plugin's own CI or from outside with `npx agent-skills-toolkit <path>`. A plugin MAY switch on more rules in its own `askit.config.json`; this contract does not ask for any of them.
+- This contract deliberately restates none of the Standard's content. The manifest schema is STANDARD.md Section 5/5.1; the rules, and which of them are core, are in the toolkit's [rules page](https://github.com/product-on-purpose/agent-skills-toolkit/blob/main/docs/reference/rules.md). When the Standard's version advances, members re-adopt on their own cadence by bumping their pin (GOVERNANCE.md Section 5); the pin, not this document, says which version of the family law a plugin meets.
 - A repo with no `library.json` is "loose components" under the Standard's Section 5 and is not eligible for a new listing.
 
 ## 5. L4 - release hygiene
