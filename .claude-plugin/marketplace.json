@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Product on Purpose: thematic AI agent skill and tool collections for product work.",
-    "version": "1.143.0"
+    "version": "1.144.0"
   },
   "plugins": [
     {
@@ -59,10 +59,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/product-on-purpose/critique-skills.git",
-        "sha": "9d7f31f940ddcec123a932ae65b83f99eb899688"
+        "sha": "87b2d677b29fcdf84d67a7e59d16505e49f66652"
       },
       "description": "Rubric-cited, machine-parseable critique skills that produce measured, evidence-graded findings instead of freeform opinion, in seven domains: usability, accessibility, clarity, argument, documentation, microcopy and forms. Use when you need a structured review of an interface, document, or piece of writing with defects cited against a rubric and reported in a machine-parseable output.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "strict": true
     },
     {
