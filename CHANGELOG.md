@@ -17,6 +17,25 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - `repin-watch` no longer mistakes any issue that mentions a member for that member's open re-pin issue. Its skip step searched open issues for the branch name without quotes. GitHub splits an unquoted `repin/<name>` into separate words and matches any issue body that contains all of them. The open bug report about the watch, #117, names every member, so from 2026-10-05 to 2026-10-13 the watch logged `agent-skills-toolkit` as behind on nine daily runs and skipped each time; #120 re-pinned it by hand. The search now quotes the branch. Measured on 2026-10-14: the quoted search matches no open issue for any of the six members, and against closed issues it still finds every real re-pin issue (#98, #92 and #90 for `agent-skills-toolkit`, #88 for `product-lifecycle-templates`). This is the third defect recorded on #117; the other two are not fixed here. Registry data unchanged.
 
+## [1.145.0] - 2026-12-25
+
+### Changed
+
+- Re-pinned `product-lifecycle-templates` from **`v0.30.0`** (`0e0a4dc`) to **`v0.30.1`** (`6bad1b0`).
+
+  ```
+  sha              0e0a4dc -> 6bad1b0
+  entry version    0.30.0  -> 0.30.1
+  metadata.version 1.144.0 -> 1.145.0
+  ```
+
+  A patch release on the member's side: the plugin no longer declares a quality tier, and it names the house rules
+  it keeps instead. No skill description or instruction changed, no template or MCP tool changed, and the listing
+  description and the README row do not move. The maintainer chose to build this patch from `v0.30.0` plus only that
+  change, so the tagged commit is on the branch `release/v0.30.1` and not on the member's `main`. An install by this
+  commit was tested before the tag was made. Released and re-pinned under the maintainer's approval of the plan that
+  retires the tiers. `strict: true` preserved; no other member entry moves.
+
 ## [1.144.0] - 2026-12-25
 
 ### Changed
