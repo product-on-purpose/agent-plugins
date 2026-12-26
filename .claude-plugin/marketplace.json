@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Product on Purpose: thematic AI agent skill and tool collections for product work.",
-    "version": "1.145.0"
+    "version": "1.146.0"
   },
   "plugins": [
     {
@@ -37,10 +37,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/product-on-purpose/writing-style-catalog.git",
-        "sha": "5ac3922ff4e2ac1d0276ce21a0d4e546710324d0"
+        "sha": "66505620cfcba38bd68b6341d52e1b1bca66670b"
       },
       "description": "Composable writing instructions on four orthogonal axes (Voice, Tone, Style, Format): pick one entry per axis and the builder assembles a ready-to-paste prompt prefix that steers any LLM toward a precise register, reasoning pattern, and layout. Ships 98 entries, 1205 worked examples, 158 diff-pairs, and 14 recipes, plus a style-profile skill that captures your personal default style and an entry-recommender skill that finds the right combination for a described situation. Use when you need a precise, composable writing instruction for an LLM.",
-      "version": "0.15.0",
+      "version": "0.15.1",
       "strict": true
     },
     {
