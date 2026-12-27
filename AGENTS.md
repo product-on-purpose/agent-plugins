@@ -29,13 +29,13 @@ The four member plugins it lists live in their own repos: `pm-skills`, `thinking
 | `CONTRIBUTING.md` | the listing contract (L1-L6) + the re-pin checklist |
 | `standards/` | the Standard's governance: `GOVERNANCE.md` (amendment lifecycle), `decisions/` (family-law ADRs, starting at 0001), `domains/astro-sites/` (the first graduated domain). The Standard text + checks relocate here in Phase 0. |
 | `docs/internal/` | program docs: `program-roadmap.md`, `registry-maintenance.md`, `orchestration/`, `convergence/`, `audits/`, and `standards-plan-roadmap/` (the standards roadmap package) |
-| `docs/internal/standards-plan-roadmap/` | the standards program: `OVERVIEW.md` (read this for the WHY), `02-roadmap.md` (the 6 phases), `03-decisions.md` (the 17 locked decisions), `06-tier-requirements.md` (Bronze/Silver/Gold), `plans/` (Phase 0 plan + change manifest), `spikes/`, `drafts/` |
+| `docs/internal/standards-plan-roadmap/` | the standards program: `OVERVIEW.md` (read this for the WHY), `02-roadmap.md` (the 6 phases), `03-decisions.md` (the 17 locked decisions), `06-tier-requirements.md` (the former tiers Bronze, Silver and Gold, which are retired), `plans/` (Phase 0 plan + change manifest), `spikes/`, `drafts/` |
 | `scripts/validate-registry.mjs` | the registry validator |
 | `_local/` | gitignored scratch (per decision D6; note the on-disk dir is currently `_LOCAL` pending the D6 casing convergence - `_LOCAL` and `_local` collide on a case-insensitive filesystem, which is why D6 standardizes on lowercase) |
 
 ## Start here for the why
 
-For the full reasoning behind the standards system - decouple-and-pin, the tiers, governance, cross-tool targeting, and the 17 decisions - read [`docs/internal/standards-plan-roadmap/OVERVIEW.md`](docs/internal/standards-plan-roadmap/OVERVIEW.md).
+For the full reasoning behind the standards system - decouple-and-pin, governance, cross-tool targeting, and the 17 decisions - read [`docs/internal/standards-plan-roadmap/OVERVIEW.md`](docs/internal/standards-plan-roadmap/OVERVIEW.md). Those pages also describe the tiers of that time. The tiers are retired since `agent-skills-toolkit` 2.0.0, and clause L3 in [`CONTRIBUTING.md`](CONTRIBUTING.md) says what a member has to meet now.
 
 ## Conventions in flux (this repo is a convergence target)
 
