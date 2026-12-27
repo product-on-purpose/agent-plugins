@@ -33,7 +33,7 @@ New listings MUST meet L1-L4 from day one. Members listed before this contract c
 
 ## 4. L3 - the Standard, bound by version
 
-- The repo MUST carry a root `library.json` whose `standard` field pins the version of the Advanced Skill Library Standard it meets. The repo does not need a `tier` field. The toolkit is retiring its tiers, and Standard 0.18 makes the field optional.
+- The repo MUST carry a root `library.json` whose `standard` field pins the version of the Advanced Skill Library Standard it meets. The repo does not need a `tier` field. The toolkit has no tiers since version 2.0.0, and the field chooses nothing.
 - A listed plugin MUST pass the **core rules** of `agent-skills-toolkit` with 0 errors, at the Standard version it pins. The check runs at the pinned commit, either in the plugin's own CI or from outside with `npx agent-skills-toolkit <path>`. A plugin MAY switch on more rules in its own `askit.config.json`; this contract does not ask for any of them.
 - This contract deliberately restates none of the Standard's content. The manifest schema is STANDARD.md Section 5/5.1; the rules, and which of them are core, are in the toolkit's [rules page](https://github.com/product-on-purpose/agent-skills-toolkit/blob/main/docs/reference/rules.md). When the Standard's version advances, members re-adopt on their own cadence by bumping their pin (GOVERNANCE.md Section 5); the pin, not this document, says which version of the family law a plugin meets.
 - A repo with no `library.json` is "loose components" under the Standard's Section 5 and is not eligible for a new listing.
