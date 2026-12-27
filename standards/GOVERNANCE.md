@@ -134,7 +134,7 @@ These standards are drafted in `_LOCAL/` and queued for promotion through Sectio
 
 ## 9. Re-adoption and the registry
 
-After a landing, each plugin re-adopts on its own cadence by bumping its `library.json` `standard` field and making the conformance edits. Two of four family plugins (`pm-skills`, `writing-style-library`) carry no `library.json` yet and so cannot pin the Standard; giving them one is the precondition for them to participate in versioned governance at all. The marketplace registry SHOULD surface each plugin's declared `standard` version and `tier`, so a consumer can see which version of the family law each plugin meets.
+After a landing, each plugin re-adopts on its own cadence by bumping its `library.json` `standard` field and making the conformance edits. Two of four family plugins (`pm-skills`, `writing-style-library`) carry no `library.json` yet and so cannot pin the Standard; giving them one is the precondition for them to participate in versioned governance at all. The marketplace registry SHOULD surface each plugin's declared `standard` version, so a consumer can see which version of the family law each plugin meets.
 
 ## See also
 
