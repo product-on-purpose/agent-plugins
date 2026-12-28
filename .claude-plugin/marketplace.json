@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Product on Purpose: thematic AI agent skill and tool collections for product work.",
-    "version": "1.148.0"
+    "version": "1.149.0"
   },
   "plugins": [
     {
@@ -48,10 +48,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/product-on-purpose/agent-skills-toolkit.git",
-        "sha": "b45d7b35bba295de64386152e2bac60853b76d89"
+        "sha": "75efac03d5de863d73bf711a1cc2bdf955b7029c"
       },
       "description": "Toolkit and Standard for authoring, validating, governing, and scaling cross-agent skill libraries (Claude Code and Codex) with core rules for everyone and house rules you choose. Follows the agentskills.io specification.",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "strict": true
     },
     {
